@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration of a bowl of Japanese chicken curry</title>
+  <desc id="desc">A simple locally created illustration of a bowl with golden curry, chicken and vegetables.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8eee5"/><stop offset="1" stop-color="#f3e6d3"/></linearGradient>
+    <linearGradient id="curry" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d89b3c"/><stop offset="1" stop-color="#bd702d"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#4e4734" flood-opacity=".17"/></filter>
+  </defs>
+  <rect width="800" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="400" cy="210" r="168" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="2"/>
+  <circle cx="400" cy="210" r="136" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <ellipse cx="400" cy="228" rx="144" ry="116" fill="#fffaf0"/>
+    <ellipse cx="400" cy="209" rx="126" ry="96" fill="#fdf9ee" stroke="#fff" stroke-width="8"/>
+    <path d="M283 206c22-50 72-78 117-78s95 28 117 78c-17 45-62 75-117 75s-100-30-117-75Z" fill="url(#curry)"/>
+    <path d="M325 181c13-15 30-13 39 1 8 13 1 27-14 31-20 6-39-14-25-32Zm87-13c15-16 39-4 38 12-1 15-17 22-30 16-13-5-17-17-8-28Zm-29 65c12-18 36-15 40 1 4 15-11 28-25 25-16-3-23-13-15-26Z" fill="#be6536"/>
+    <path d="M299 210c19 38 56 62 101 66-34 6-83-6-112-40Z" fill="#edc66b" opacity=".85"/>
+    <circle cx="346" cy="205" r="8" fill="#85a65b"/><circle cx="445" cy="196" r="7" fill="#85a65b"/><circle cx="408" cy="235" r="6" fill="#85a65b"/>
+  </g>
+  <path d="M300 335h200" stroke="#fff" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+</svg>
